@@ -1,0 +1,12 @@
+{
+    "python-envs.pythonProjects": [],
+    "python.defaultInterpreterPath": "C:\\Users\\erick\\.conda\\envs\\clinical-genai-py311\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+    "python.linting.enabled": true,
+    "python.linting.flake8Enabled": true,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.pytest_cache": true
+    }
+}

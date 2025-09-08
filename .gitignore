@@ -1,0 +1,4 @@
+# Large data files
+data/external/*.zip
+data/raw/*.csv
+
