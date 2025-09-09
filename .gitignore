@@ -2,3 +2,22 @@
 data/external/*.zip
 data/raw/*.csv
 
+
+# Model files and checkpoints
+models/
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+*.pth
+*.pkl
+*.h5
+*.model
+
+# Tokenizer files (these are usually fine to include, but yours are large)
+tokenizer.json
+
+# Training outputs
+checkpoints/
+logs/
+wandb/
